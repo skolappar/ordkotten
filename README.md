@@ -1,31 +1,28 @@
 # Ordkotten – ord och begrepp
 
-A Skolappar app for förskolan (3–5 years): a picture dictionary and word games for building Swedish
-vocabulary – especially for children who learn Swedish as a second language. Everything is heard,
-nothing has to be read.
+Bildordbok och ordlekar för förskolan: tryck på saker i sex rum och hör orden med en/ett, hitta rätt bild och lek med motsatser.
 
-- **Rummen** – six rooms (köket, kläder, kroppen, leksaker, ute, mat), four things in each. Tap a thing
-  and Kotten says its word with en/ett ("en mössa", "ett äpple"). When all four are heard Kotten cheers
-  and the arrow to the next room lights up.
-- **Var är …?** – "Var är mössan? Tryck på mössan." Level 1: two pictures from different rooms, level 2:
-  three, level 3: four from the same room. Tap the picture, or drag it to Kotten.
-- **Vad är det här?** – one picture and two words to hear, in two bubbles that differ in colour, shape
-  and dots (blue circle •, orange square ••). Tapping a bubble says its word, then it is judged.
-  Level 1: the other word is from another room, level 2: from the same room. A bubble can also be
-  dragged onto the picture.
-- **Motsatser** – stor/liten (the same picture big and small), full/tom (glass, basket),
-  varm/kall (sun/snowman, hot cocoa/ice cream). Every round has all three pairs.
+![Ordkotten – ord och begrepp](https://www.skolappar.org/images/715585077c9ba2cd3fad022cb7f52566.png)
 
-Rounds of five tasks, then Kotten cheers ("Vill du leka en gång till?"). A wrong try gets a spoken hint
-and a wiggle; after two tries Kotten shows the answer. No timer, no score to lose.
+**Spela:** https://ordkotten.skolappar.org · **På Skolappar:** [skolappar.org/app/ordkotten](https://www.skolappar.org/app/ordkotten) · öppen källkod (MIT)
 
-## Lpfö 18 (no Lgr22 – `curriculum.json` is `[]`)
+## Om appen
+
+Ordkotten är en bildordbok för barn 3–5 år, särskilt värdefull för barn som lär sig svenska som andraspråk. I sex rum (köket, kläder, kroppen, leksaker, ute, mat) trycker barnet på en sak och Kotten säger ordet med en eller ett: "en mössa", "ett äpple". I lekarna Var är …? och Vad är det här? övar barnet att känna igen orden, och i Motsatser övar barnet stor och liten, full och tom, varm och kall. Allt läses upp, så barnet behöver inte kunna läsa. Under För vuxna finns tips för att prata om orden hemma på vilket språk som helst. Gratis, ingen reklam och inga köp.
+
+## Läroplanen
+
+Ordkotten är gjord för förskolan och utgår från förskolans läroplan, Lpfö 18.
 
 - Förskolan ska ge varje barn förutsättningar att utveckla ett nyanserat talspråk, ordförråd och begrepp.
 - Barn med ett annat modersmål än svenska ska få möjlighet att utveckla både det svenska språket och sitt
   modersmål (svenska som andraspråk, flerspråkighet). The adult view asks families to say the words in
   their own language too.
 - Begrepp: stor–liten, full–tom, varm–kall.
+
+## Om Skolappar
+
+Ordkotten är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lpfö 18 för förskolan, Lgr22 för grundskolan), är gratis att använda och är öppen källkod. Ordkotten körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## For the adult (in the app, "För vuxna")
 
@@ -49,3 +46,13 @@ adult. Progress (levels, rounds, today) is kept only in `localStorage`. Play dat
 as a round, done at 100 % when all four words are heard).
 
 Voice: OmniVoice (k2-fsa, CC BY-NC) – the full attribution is in the app's "För vuxna".
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
